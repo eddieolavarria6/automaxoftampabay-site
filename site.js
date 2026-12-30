@@ -1,3 +1,4 @@
+if(!document.title.startsWith('Page not found'))document.head.appendChild(Object.assign(document.createElement('script'),{async:true,crossOrigin:'anonymous',src:'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5759760999283438'}));
 (function(){
 var close={0:18,1:19,2:19,3:19,4:19,5:19,6:18};
 var f=new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',weekday:'short',hour:'numeric',hourCycle:'h23'}).formatToParts(new Date());
